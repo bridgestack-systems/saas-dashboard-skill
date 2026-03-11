@@ -1,0 +1,17 @@
+{
+  "skill": "Frontend Development",
+  "name": "saas-dashboard-skill",
+  "title": "Multi-Tenant SaaS Dashboard",
+  "description": "A responsive multi-tenant dashboard MVP featuring user authentication, data visualization, and tenant isolation. Built with React, TypeScript, and Tailwind CSS to demonstrate modern frontend architecture for SaaS platforms.",
+  "tech_stack": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Recharts",
+    "React Router",
+    "LocalStorage",
+    "Vite"
+  ],
+  "built_at": "2026-03-11T15:30:40.488257",
+  "built_by": "portfolio-agent"
+}
